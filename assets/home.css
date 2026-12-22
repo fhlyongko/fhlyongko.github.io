@@ -15,3 +15,7 @@
 @media(max-width:375px){html:lang(en) .hero i{font-size:30px}}
 @media(max-width:350px){html:lang(en) .hero i{font-size:27px}}
 .projects .art{max-width:100%}
+.tools a,nav a{display:inline-flex;align-items:center;min-height:44px}
+.lang{gap:5px}
+@media(max-width:1020px){nav.open a{min-height:48px;border-bottom:1px solid #d9ded5}}
+@media(max-width:760px){summary{padding:7px 0}.go{display:inline-block;padding:7px 0}}
