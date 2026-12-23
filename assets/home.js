@@ -1,6 +1,6 @@
 const menu=document.querySelector('nav'),button=document.querySelector('button'),lang=document.querySelector('.lang')
 function openMenu(on){menu.classList.toggle('open',on);button.setAttribute('aria-expanded',String(on))}
-const mobile=matchMedia('(max-width:1020px)')
+const mobile=matchMedia('(max-width:1100px)')
 mobile.addEventListener('change',()=>openMenu(false))
 button.onclick=()=>{
   const opening=!menu.classList.contains('open')
