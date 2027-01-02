@@ -32,38 +32,6 @@ const sites=[
   "k": "연구자의 길 · 논문에서 교수 임용까지 | Academic Lecture Studio"
  },
  {
-  "i": 9,
-  "c": "웹북",
-  "t": "AI와 TED로 배우는 글로벌 커뮤니케이션",
-  "d": "강연에서 근거를 찾고 내 의견을 영어로 표현하는 한영 교재",
-  "u": "https://ai-ted-webbook-2027.fhlyongko.chatgpt.site",
-  "k": "인공지능과 TED 강의로 배우는 글로벌 커뮤니케이션 · 2027 한영 웹북"
- },
- {
-  "i": 11,
-  "c": "웹북",
-  "t": "AI 시대의 학부생을 위한 영어 글쓰기",
-  "d": "아이디어를 초안으로 옮기고 피드백을 검토하는 과정",
-  "u": "https://undergraduate-writing-2027.fhlyongko.chatgpt.site",
-  "k": "AI 시대의 학부생을 위한 영어 글쓰기 · 2027"
- },
- {
-  "i": 12,
-  "c": "웹북",
-  "t": "영어논문을 쓰는 대학원생",
-  "d": "연구 질문부터 논의까지 이어지는 대학원 강의 웹북",
-  "u": "https://graduate-writing-book-2027.fhlyongko.chatgpt.site",
-  "k": "영어논문을 쓰는 대학원생 · 2027 강의 웹북"
- },
- {
-  "i": 15,
-  "c": "웹북",
-  "t": "AI 피드백과 영어 문장 퇴고",
-  "d": "영어 문장의 의미와 근거를 확인하고 연구 질문 만들기",
-  "u": "https://ai-english-student-webbook.fhlyongko.chatgpt.site",
-  "k": "AI 피드백과 영어 문장 퇴고"
- },
- {
   "i": 19,
   "c": "강의실",
   "t": "대학원 영어학술논문 작성",
@@ -94,22 +62,6 @@ const sites=[
   "d": "연구 주제와 논문 사이의 인용 관계 탐색",
   "u": "https://yongjik-lee-citation-atlas.fhlyongko.chatgpt.site",
   "k": "이용직 연구 인용 위키"
- },
- {
-  "i": 30,
-  "c": "웹북",
-  "t": "Academic Writing and Educational Research",
-  "d": "8장부터 영어 원문 읽기 · PDF와 EPUB",
-  "u": "https://academic-writing-chapter-eight.fhlyongko.chatgpt.site",
-  "k": "Academic Writing and Educational Research"
- },
- {
-  "i": 31,
-  "c": "웹북",
-  "t": "내 연구가 영어논문이 되는 순간",
-  "d": "장별로 읽는 영어논문 작성 교재 · PDF와 EPUB",
-  "u": "https://graduate-academic-writing-ebook.fhlyongko.chatgpt.site",
-  "k": "내 연구가 영어논문이 되는 순간"
  },
  {
   "i": 38,
